@@ -13,7 +13,7 @@ const MENU = {
   "Doces e salgados": [
     ["Croissant de manteiga", "Folhado, assado a cada manhã.", "15", "1555507036-ab1f4038808a"],
     ["Bolo de cenoura", "Com calda de chocolate meio amargo.", "13", "1578985545062-69928b1d9587"],
-    ["Pão de queijo", "Mineiro, crocante por fora e macio por dentro.", "8", "1509440159596-0249088772ff"]
+    ["Pão de queijo", "Mineiro, crocante por fora e macio por dentro.", "10", "1509440159596-0249088772ff"]
   ]
 };
 const $ = s => document.querySelector(s);
